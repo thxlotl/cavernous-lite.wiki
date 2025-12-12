@@ -1,3 +1,3 @@
 List of all biomes in Cavernous Lite:
 
-[Fungal Caves](Fungal-Caves)
+- [Fungal Caves](Biomes/Fungal-Caves)
